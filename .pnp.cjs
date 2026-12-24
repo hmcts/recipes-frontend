@@ -504,7 +504,7 @@ const RAW_RUNTIME_STATE =
           ["debug", "virtual:bdeb9ff2c27652ab0b48e2b4b7da3b19c234e296477c492f7e86e093d9623a8d5d6d542fa002289eee5daadea58324c140cd734b64ffb6d3abf38cb16b56e15c#npm:4.4.0"],\
           ["gensync", "npm:1.0.0-beta.2"],\
           ["json5", "npm:2.2.3"],\
-          ["semver", "npm:7.6.3"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -527,7 +527,7 @@ const RAW_RUNTIME_STATE =
           ["@types/eslint", null],\
           ["eslint", "npm:8.57.1"],\
           ["eslint-visitor-keys", "npm:2.1.0"],\
-          ["semver", "npm:7.6.3"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "packagePeers": [\
           "@babel/core",\
@@ -595,7 +595,7 @@ const RAW_RUNTIME_STATE =
           ["@babel/helper-validator-option", "npm:7.25.9"],\
           ["browserslist", "npm:4.24.3"],\
           ["lru-cache", "npm:5.1.1"],\
-          ["semver", "npm:7.6.3"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "linkType": "HARD"\
       }],\
@@ -607,7 +607,7 @@ const RAW_RUNTIME_STATE =
           ["@babel/helper-validator-option", "npm:7.25.9"],\
           ["browserslist", "npm:4.24.3"],\
           ["lru-cache", "npm:5.1.1"],\
-          ["semver", "npm:7.6.3"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -632,7 +632,7 @@ const RAW_RUNTIME_STATE =
           ["@babel/helper-skip-transparent-expression-wrappers", "npm:7.25.9"],\
           ["@babel/traverse", "npm:7.26.4"],\
           ["@types/babel__core", null],\
-          ["semver", "npm:7.6.3"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "packagePeers": [\
           "@babel/core",\
@@ -657,7 +657,7 @@ const RAW_RUNTIME_STATE =
           ["@babel/helper-annotate-as-pure", "npm:7.25.9"],\
           ["@types/babel__core", null],\
           ["regexpu-core", "npm:6.2.0"],\
-          ["semver", "npm:7.6.3"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "packagePeers": [\
           "@babel/core",\
@@ -3262,7 +3262,7 @@ const RAW_RUNTIME_STATE =
           ["babel-plugin-polyfill-corejs2", "virtual:74bb20cd2f22cc22ba716b72a0c919e3730023755eada76d9a9b3748a7a462a217ea2eabf520d6aeda45708e7e4f674d76d32556ce6265ec64d9cf8f7b958c10#npm:0.4.12"],\
           ["babel-plugin-polyfill-corejs3", "virtual:74bb20cd2f22cc22ba716b72a0c919e3730023755eada76d9a9b3748a7a462a217ea2eabf520d6aeda45708e7e4f674d76d32556ce6265ec64d9cf8f7b958c10#npm:0.10.6"],\
           ["babel-plugin-polyfill-regenerator", "virtual:74bb20cd2f22cc22ba716b72a0c919e3730023755eada76d9a9b3748a7a462a217ea2eabf520d6aeda45708e7e4f674d76d32556ce6265ec64d9cf8f7b958c10#npm:0.6.3"],\
-          ["semver", "npm:7.6.3"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "packagePeers": [\
           "@babel/core",\
@@ -3591,7 +3591,7 @@ const RAW_RUNTIME_STATE =
           ["babel-plugin-polyfill-corejs3", "virtual:9cadade59865ccf72c73235b63145e55f9864c3c1c53925d5cc15474d6bc03a7e31ff15a82847e0e601d023618dc726ce69d342cd4b245751ffb05817ca69b5e#npm:0.11.1"],\
           ["babel-plugin-polyfill-regenerator", "virtual:74bb20cd2f22cc22ba716b72a0c919e3730023755eada76d9a9b3748a7a462a217ea2eabf520d6aeda45708e7e4f674d76d32556ce6265ec64d9cf8f7b958c10#npm:0.6.3"],\
           ["core-js-compat", "npm:3.40.0"],\
-          ["semver", "npm:7.6.3"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "packagePeers": [\
           "@babel/core",\
@@ -4808,7 +4808,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/@npmcli-fs-npm-4.0.0-1d9cc8a27b-405c4490e1.zip/node_modules/@npmcli/fs/",\
         "packageDependencies": [\
           ["@npmcli/fs", "npm:4.0.0"],\
-          ["semver", "npm:7.6.3"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -5228,7 +5228,7 @@ const RAW_RUNTIME_STATE =
           ["@types/shimmer", "npm:1.2.0"],\
           ["import-in-the-middle", "npm:1.12.0"],\
           ["require-in-the-middle", "npm:7.4.0"],\
-          ["semver", "npm:7.6.3"],\
+          ["semver", "npm:7.8.6"],\
           ["shimmer", "npm:1.2.1"]\
         ],\
         "packagePeers": [\
@@ -5281,7 +5281,7 @@ const RAW_RUNTIME_STATE =
           ["@opentelemetry/semantic-conventions", "npm:1.28.0"],\
           ["@types/opentelemetry__api", null],\
           ["forwarded-parse", "npm:2.1.2"],\
-          ["semver", "npm:7.6.3"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "packagePeers": [\
           "@opentelemetry/api",\
@@ -5781,7 +5781,7 @@ const RAW_RUNTIME_STATE =
           ["@opentelemetry/propagator-jaeger", "virtual:33915b0b5d9b59c6cd18ae8024eabbfc297b768a9c5e8f42f18eb1ac3865c0b342fcfbb69b2cb0c2b530ecbfd8dd63394ac755c6ce6759427ce9b38a11fa7f23#npm:1.30.1"],\
           ["@opentelemetry/sdk-trace-base", "virtual:beb4e00e9d736d44888f645af0bb1153cc319b882a3fe08dbb4b6610b699f5615ca8bebf3654ea42afbc0a7262dc24de2ebae9425d11918f01aaaa70e4203c33#npm:1.30.1"],\
           ["@types/opentelemetry__api", null],\
-          ["semver", "npm:7.6.3"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "packagePeers": [\
           "@opentelemetry/api",\
@@ -6337,7 +6337,7 @@ const RAW_RUNTIME_STATE =
           ["metro-config", "npm:0.81.0"],\
           ["metro-core", "npm:0.81.0"],\
           ["readline", "npm:1.3.0"],\
-          ["semver", "npm:7.6.3"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "packagePeers": [\
           "@react-native-community/cli",\
@@ -6361,7 +6361,7 @@ const RAW_RUNTIME_STATE =
           ["metro-core", "npm:0.81.0"],\
           ["node-fetch", "virtual:a832c3f38e7108515107724bbf3e795deed80c15ed7ebfbc0382dd5640c83fabb3fba3a32972cf3182b79e1e50477507eaeda3e59e2ae4bc7ba01e977e494510#npm:2.7.0"],\
           ["readline", "npm:1.3.0"],\
-          ["semver", "npm:7.6.3"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "packagePeers": [\
           "@react-native-community/cli-server-api",\
@@ -7477,7 +7477,7 @@ const RAW_RUNTIME_STATE =
           ["globby", "npm:11.1.0"],\
           ["is-glob", "npm:4.0.3"],\
           ["minimatch", "npm:9.0.5"],\
-          ["semver", "npm:7.6.3"],\
+          ["semver", "npm:7.8.6"],\
           ["ts-api-utils", "virtual:bf5f95ffff2fedee5eb2fd3add5b44c8033f70b994dcb7308131c8de8644792a394b92d770a9d7391cd8d1c0edf651f59faad5efa7005f31e46c1dd231405e4c#npm:1.4.3"],\
           ["typescript", "patch:typescript@npm%3A5.7.3#optional!builtin<compat/typescript>::version=5.7.3&hash=5786d5"]\
         ],\
@@ -7498,7 +7498,7 @@ const RAW_RUNTIME_STATE =
           ["globby", "npm:11.1.0"],\
           ["is-glob", "npm:4.0.3"],\
           ["minimatch", "npm:9.0.5"],\
-          ["semver", "npm:7.6.3"],\
+          ["semver", "npm:7.8.6"],\
           ["ts-api-utils", "virtual:10c05ae0ef1684c53aeac270c2c36b9a4a6077a74331ce2729d5fe1663c32f77e12cd3d634dd6861f3842cd9b9f9ed782effe23ae8372d134c84d6b18159fb39#npm:1.4.3"],\
           ["typescript", null]\
         ],\
@@ -7519,7 +7519,7 @@ const RAW_RUNTIME_STATE =
           ["fast-glob", "npm:3.3.2"],\
           ["is-glob", "npm:4.0.3"],\
           ["minimatch", "npm:9.0.5"],\
-          ["semver", "npm:7.6.3"],\
+          ["semver", "npm:7.8.6"],\
           ["ts-api-utils", "virtual:10c05ae0ef1684c53aeac270c2c36b9a4a6077a74331ce2729d5fe1663c32f77e12cd3d634dd6861f3842cd9b9f9ed782effe23ae8372d134c84d6b18159fb39#npm:1.4.3"],\
           ["typescript", null]\
         ],\
@@ -8712,7 +8712,7 @@ const RAW_RUNTIME_STATE =
           ["@babel/core", "npm:7.26.10"],\
           ["@babel/helper-define-polyfill-provider", "virtual:e0653cbff6b644eb6d2467ced587e5b9c3b187d02471baf41b384960caf2dcea8b013f54373976f862acb1c1ca53f7b6a4d37f07ae4950897f4ac678c84531d8#npm:0.6.3"],\
           ["@types/babel__core", null],\
-          ["semver", "npm:7.6.3"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "packagePeers": [\
           "@babel/core",\
@@ -10309,7 +10309,7 @@ const RAW_RUNTIME_STATE =
           ["postcss-modules-scope", "virtual:9331004373c7fd69335e939f0b108e1a68a41fee6f950409a562fc0eab755e31bc2419803f208e0bb1792ff40fef75f6cd84f1c9a2d28bcd0496d6e208f022aa#npm:3.2.1"],\
           ["postcss-modules-values", "virtual:9331004373c7fd69335e939f0b108e1a68a41fee6f950409a562fc0eab755e31bc2419803f208e0bb1792ff40fef75f6cd84f1c9a2d28bcd0496d6e208f022aa#npm:4.0.0"],\
           ["postcss-value-parser", "npm:4.2.0"],\
-          ["semver", "npm:7.6.3"],\
+          ["semver", "npm:7.8.6"],\
           ["webpack", "virtual:e611503ae48855d3acf14aaef5ba53a1f4a095d65ded6f039f6c98d1d7c9f3dbe073d9a213d0eac67a43ce9e11bd14049a1f95c0cde812ac581bca64bbcc7961#npm:5.97.1"]\
         ],\
         "packagePeers": [\
@@ -10773,7 +10773,7 @@ const RAW_RUNTIME_STATE =
           ["proper-lockfile", "npm:3.2.0"],\
           ["resolve-from", "npm:5.0.0"],\
           ["sanitize-filename", "npm:1.6.3"],\
-          ["semver", "npm:7.6.3"],\
+          ["semver", "npm:7.8.6"],\
           ["serialize-error", "npm:8.1.0"],\
           ["shell-quote", "npm:1.8.2"],\
           ["signal-exit", "npm:3.0.7"],\
@@ -10829,7 +10829,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/diagnostic-channel-npm-1.1.1-fcb6c82af0-bbfc422b8a.zip/node_modules/diagnostic-channel/",\
         "packageDependencies": [\
           ["diagnostic-channel", "npm:1.1.1"],\
-          ["semver", "npm:7.6.3"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -11088,7 +11088,7 @@ const RAW_RUNTIME_STATE =
           ["@one-ini/wasm", "npm:0.1.1"],\
           ["commander", "npm:10.0.1"],\
           ["minimatch", "npm:9.0.1"],\
-          ["semver", "npm:7.6.3"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -11627,7 +11627,7 @@ const RAW_RUNTIME_STATE =
           ["object.fromentries", "npm:2.0.8"],\
           ["object.groupby", "npm:1.0.3"],\
           ["object.values", "npm:1.2.1"],\
-          ["semver", "npm:7.6.3"],\
+          ["semver", "npm:7.8.6"],\
           ["string.prototype.trimend", "npm:1.0.9"],\
           ["tsconfig-paths", "npm:3.15.0"]\
         ],\
@@ -14079,7 +14079,7 @@ const RAW_RUNTIME_STATE =
           ["@babel/parser", "npm:7.26.3"],\
           ["@istanbuljs/schema", "npm:0.1.3"],\
           ["istanbul-lib-coverage", "npm:3.2.2"],\
-          ["semver", "npm:7.6.3"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "linkType": "HARD"\
       }],\
@@ -14091,7 +14091,7 @@ const RAW_RUNTIME_STATE =
           ["@babel/parser", "npm:7.26.3"],\
           ["@istanbuljs/schema", "npm:0.1.3"],\
           ["istanbul-lib-coverage", "npm:3.2.2"],\
-          ["semver", "npm:7.6.3"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -14705,7 +14705,7 @@ const RAW_RUNTIME_STATE =
           ["jest-util", "npm:29.7.0"],\
           ["natural-compare", "npm:1.4.0"],\
           ["pretty-format", "npm:29.7.0"],\
-          ["semver", "npm:7.6.3"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -15133,7 +15133,7 @@ const RAW_RUNTIME_STATE =
           ["lodash.isstring", "npm:4.0.1"],\
           ["lodash.once", "npm:4.1.1"],\
           ["ms", "npm:2.1.3"],\
-          ["semver", "npm:7.6.3"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -15651,7 +15651,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["make-dir", "npm:2.1.0"],\
           ["pify", "npm:4.0.1"],\
-          ["semver", "npm:7.6.3"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "linkType": "HARD"\
       }],\
@@ -15659,7 +15659,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/make-dir-npm-4.0.0-ec3cd921cc-bf0731a2dd.zip/node_modules/make-dir/",\
         "packageDependencies": [\
           ["make-dir", "npm:4.0.0"],\
-          ["semver", "npm:7.6.3"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -16647,7 +16647,7 @@ const RAW_RUNTIME_STATE =
           ["make-fetch-happen", "npm:14.0.3"],\
           ["nopt", "npm:8.0.0"],\
           ["proc-log", "npm:5.0.0"],\
-          ["semver", "npm:7.6.3"],\
+          ["semver", "npm:7.8.6"],\
           ["tar", "npm:7.4.3"],\
           ["which", "npm:5.0.0"]\
         ],\
@@ -16714,7 +16714,7 @@ const RAW_RUNTIME_STATE =
           ["ignore-by-default", "npm:1.0.1"],\
           ["minimatch", "npm:3.1.2"],\
           ["pstree.remy", "npm:1.1.8"],\
-          ["semver", "npm:7.6.3"],\
+          ["semver", "npm:7.8.6"],\
           ["simple-update-notifier", "npm:2.0.0"],\
           ["supports-color", "npm:5.5.0"],\
           ["touch", "npm:3.1.1"],\
@@ -17172,7 +17172,7 @@ const RAW_RUNTIME_STATE =
           ["node.extend", "npm:2.0.3"],\
           ["p-timeout", "npm:4.1.0"],\
           ["puppeteer", "npm:9.1.1"],\
-          ["semver", "npm:7.6.3"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -18242,7 +18242,7 @@ const RAW_RUNTIME_STATE =
           ["react-refresh", "npm:0.14.2"],\
           ["regenerator-runtime", "npm:0.13.11"],\
           ["scheduler", "npm:0.24.0-canary-efb381bbf-20230505"],\
-          ["semver", "npm:7.6.3"],\
+          ["semver", "npm:7.8.6"],\
           ["stacktrace-parser", "npm:0.1.10"],\
           ["whatwg-fetch", "npm:3.6.20"],\
           ["ws", "virtual:5f11ddb433cfa84f1d0fd1abb97206a6e4ccee1efc381c1c0aae48f23f4b9c1de4c87dd72c4e9b0fecb6b3d35d83dad7f4daf97339ba6b7d2a03fb0e486675f5#npm:6.2.3"],\
@@ -18291,7 +18291,7 @@ const RAW_RUNTIME_STATE =
           ["react-refresh", "npm:0.14.2"],\
           ["regenerator-runtime", "npm:0.13.11"],\
           ["scheduler", "npm:0.25.0"],\
-          ["semver", "npm:7.6.3"],\
+          ["semver", "npm:7.8.6"],\
           ["stacktrace-parser", "npm:0.1.10"],\
           ["whatwg-fetch", "npm:3.6.20"],\
           ["ws", "virtual:5f11ddb433cfa84f1d0fd1abb97206a6e4ccee1efc381c1c0aae48f23f4b9c1de4c87dd72c4e9b0fecb6b3d35d83dad7f4daf97339ba6b7d2a03fb0e486675f5#npm:6.2.3"],\
@@ -19099,10 +19099,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["semver", [\
-      ["npm:7.6.3", {\
-        "packageLocation": "./.yarn/cache/semver-npm-7.6.3-57e82c14d5-36b1fbe1a2.zip/node_modules/semver/",\
+      ["npm:7.8.6", {\
+        "packageLocation": "./.yarn/cache/semver-npm-7.8.6-233581c96f-76fd62a781.zip/node_modules/semver/",\
         "packageDependencies": [\
-          ["semver", "npm:7.6.3"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -19347,7 +19347,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/simple-update-notifier-npm-2.0.0-4d6e5dba61-40bd4f96aa.zip/node_modules/simple-update-notifier/",\
         "packageDependencies": [\
           ["simple-update-notifier", "npm:2.0.0"],\
-          ["semver", "npm:7.6.3"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -20552,7 +20552,7 @@ const RAW_RUNTIME_STATE =
           ["json5", "npm:2.2.3"],\
           ["lodash.memoize", "npm:4.1.2"],\
           ["make-error", "npm:1.3.6"],\
-          ["semver", "npm:7.6.3"],\
+          ["semver", "npm:7.8.6"],\
           ["typescript", "patch:typescript@npm%3A5.7.3#optional!builtin<compat/typescript>::version=5.7.3&hash=5786d5"],\
           ["yargs-parser", "npm:21.1.1"]\
         ],\
@@ -20592,7 +20592,7 @@ const RAW_RUNTIME_STATE =
           ["chalk", "npm:4.1.2"],\
           ["enhanced-resolve", "npm:5.17.1"],\
           ["micromatch", "npm:4.0.8"],\
-          ["semver", "npm:7.6.3"],\
+          ["semver", "npm:7.8.6"],\
           ["source-map", "npm:0.7.4"],\
           ["typescript", "patch:typescript@npm%3A5.7.3#optional!builtin<compat/typescript>::version=5.7.3&hash=5786d5"],\
           ["webpack", "virtual:e611503ae48855d3acf14aaef5ba53a1f4a095d65ded6f039f6c98d1d7c9f3dbe073d9a213d0eac67a43ce9e11bd14049a1f95c0cde812ac581bca64bbcc7961#npm:5.97.1"]\
